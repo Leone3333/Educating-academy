@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+:root{
+    --rosa1: #b42276;
+    --rosa2: #cd348c;
+    --rosa3: #ed5aae;
+    --gelo: #f1f1f1;
+    --preto: #262626;
+    --branco: #ffff;
+}
+
+.img-class{
+    width:100%;
+    height:auto;
+    /* border: 2px solid blue; */
+    /* background: var(--branco); */
+    /* border-top-right-radius: 20px;
+    border-top-left-radius: 20px; */
+}
+
+.img-class > img{
+    width:100%;
+}
+
+/* eskeletom */
+.infosClass{
+    /* border: 2px solid red; */
+}
+
+.className{
+    /* border: 2px solid green; */
+    margin-top:-20px;
+    font-size: 24px;
+    color: var(--rosa2);
+    font-weight:800;
+    font-family: "Nunito";
+}
+
+.div-warrper-turno {
+    background: #ececec;
+    border-radius: 20px;
+    width: 230px;
+    height: 42px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.selectTurno {
+    /* border: 1px solid rgb(0, 4, 255); */
+    padding-left: 15px;
+    border-radius: 25px;
+    background: #ececec;
+    width: 100%;
+    font-size: 18px;
+    color: var(--rosa2);
+    font-weight: 700;
+    font-family: "Nunito";
+}
+
+.seta {
+    position: absolute;
+    pointer-events: none;
+    font-size: 45px;
+    color: var(--rosa1);
+}
+
+.alunosQtt{
+    /* border: 2px solid orange; */
+    display:flex;
+    gap: 60%;
+}
+
+.alunosQtt > h2{
+    font-size: 18px;
+    color: var(--rosa2);
+}
+
+.btn-matricular{
+    /* border: 1px solid yellow;    */
+    display:flex;
+    align-items:flex-end;
+    justify-content:flex-end;
+    margin-top: 12px;
+}
+
+.matricular-btn{
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    outline:none;
+    background: linear-gradient(to bottom, var(--rosa3), #bd0859);
+    /* background: linear-gradient(to left, red, blue); */
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Nunito";
+    color: var(--branco);
+}

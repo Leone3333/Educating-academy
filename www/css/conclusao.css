@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --rosa1: #b42276;
+    --rosa2: #cd348c;
+    --rosa3: #ed5aae;
+    --gelo: #f1f1f1;
+    --preto: #262626;
+    --branco: #ffff;
+}
+
+.navbar {
+    /* border:2px solid blue; */
+    padding: 5px;
+}
+
+.navbar-home {
+    /* border:2px solid red; */
+    padding: 2px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 50%;
+    background: var(--rosa2);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-svg {
+    color: var(--branco);
+    font-weight: 500;
+    font-size: 32px;
+}
+
+.div-card {
+    border: 2px solid var(--rosa2);
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 20px;
+    width: 85%;
+    height: auto;
+}
+
+.div-status-card {
+    /* border: 1px solid green; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.status-card {
+    /* border: 2px solid blue; */
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    /* padding: 3px; */
+
+}
+
+.status-card>i {
+    color: var(--rosa1);
+    font-weight: 500;
+    font-size: 35px;
+    margin-left: 10px;
+}
+
+.status-card>spam {
+    color: var(--rosa1);
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.div-tittle-conclusao {
+    /* border:2px solid rgb(243, 36, 70); */
+    width: 90%;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+.div-tittle-conclusao>h1 {
+    font-size: 25px;
+    color: var(--rosa2);
+    font-weight: 700;
+    font-family: 'Nunito';
+}
+
+.div-obs {
+    /* border:2px solid green; */
+    width: 70%;
+}
+
+.div-obs>h2 {
+    color: var(--rosa2);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.div-card-info {
+    border: 2px solid var(--rosa3);
+    border-radius: 20px;
+    background: #ececec;
+    height:auto;
+}
+
+.top-card-info {
+    /* border: 1px solid blue; */
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.top-card-info1 {
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+.top-card-info1>h3 {
+    color: var(--rosa1);
+    font-weight: 800;
+    font-size: 16px;
+    font-family: 'Nunito';
+}
+
+.top-card-info2 {
+    /* border: 1px solid orange; */
+    position: relative;
+    top: -10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 190px;
+
+}
+
+.top-card-info2>h4 {
+    color: var(--rosa1);
+    font-weight: 800;
+    font-size: 14px;
+    font-family: 'Nunito';
+}
+
+.card-info-descricao {
+    /* border: 2px solid brown; */
+    position: relative;
+    top: -30px;
+    padding: 10px;
+}
+
+.card-info-descricao>p,li,h5 {
+    color: #262626;
+    font-weight: 500;
+    font-size: 14px;
+    font-family: 'Nunito';
+}
+
+.card-info-descricao>ul {
+    position: relative;
+    top: -20px;
+}
+

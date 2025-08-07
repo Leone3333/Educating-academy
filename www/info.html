@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Required meta tags-->
+    <meta charset="utf-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <!-- Color theme for statusbar (Android only) -->
+    <meta name="theme-color" content="#2196f3">
+    <!-- Your app title -->
+    <title>My App</title>
+    <!-- Path to Framework7 Library Bundle CSS -->
+    <link rel="stylesheet" href="lib/framework7-bundle.min.css">
+    <!-- CSS PERSONALIZADO PARA MENU-->
+    <link rel="stylesheet" href="css/personalizado.css">
+    <link rel="stylesheet" href="css/info.css">
+    <!--Ícones Material Design-->
+    <link rel="stylesheet" href="css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="css/remixIcons/remixicon.css">
+
+</head>
+
+<body>
+    <!-- App root element -->
+    <div id="app">
+        <!-- Your main view, should have "view-main" class -->
+        <div class="view view-main">
+            <!-- Initial Page, "data-name" contains page name -->
+            <div data-name="inforClasse" class="page">
+                <!-- Top Navbar -->
+                <div class="img-class ">
+                    <img src="img/educacao-infantil-1024x683.jpg">
+                </div>
+
+                <!-- Scrollable page content -->
+                <div class="page-content">
+                    <div class="block">
+
+                        <div class="infosClass">
+                            <h1 class="className"> Grupo 5</h1>
+
+                            <div class="div-warrper-turno">
+                                <select class="selectTurno" name="turnos">
+                                    <option value="grupo5">Matutino</option>
+                                    <option value="grupo4">Vespetino</option>
+                                    <option value="grupo4">Integral</option>
+
+                                </select>
+                                <i class="ri-arrow-down-s-fill seta"></i>
+                            </div>
+
+
+                            <div class="alunosQtt">
+                                <h2 id="" class="">Alunos</h2>
+                                <h2 id="" class="">14/40</h2>
+                            </div>
+
+                            <div class="display-flex align-items-center justify-content-center">
+                                <p id="" class="descricaoClass">
+                                    O Grupo 5 na Educação Infantil é o último nível, geralmente destinado a crianças de
+                                    5 a 6 anos, preparando-as para o Ensino Fundamental. É a fase que encerra o primeiro
+                                    ciclo da Educação Básica e promove a transição para o próximo nível de ensino.
+                                </p>
+                            </div>
+
+                            <p>Detalhes do Grupo 5</p>
+                            <ul>
+                                <li>idade </li>
+                                <li>As crianças geralmente têm entre 5 e 6 anos.</li>
+                            </ul>
+
+                            <div class="btn-matricular">
+                                <a href="/doc/">
+                                    <button class="matricular-btn">Matriculesse<spam><i
+                                    class="ri-arrow-right-fill"></i></spam></button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- Path to Framework7 Library Bundle JS-->
+    <script type="text/javascript" src="lib/framework7-bundle.min.js"></script>
+    <!-- jQuery -->
+    <script type="text/javascript" src="lib/jquery-3.7.0.min.js"></script>
+    <!-- Roteamento do app-->
+    <script type="text/javascript" src="js/routes.js"></script>
+    <script src="cordova.js"></script>
+</body>
+
+</html>

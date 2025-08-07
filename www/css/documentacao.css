@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --rosa1: #b42276;
+    --rosa2: #cd348c;
+    --rosa3: #ed5aae;
+    --gelo: #f1f1f1;
+    --preto: #262626;
+    --branco: #ffff;
+}
+
+.div-tittle-docs {
+    /* border: 2px solid red; */
+}
+
+.div-tittle-docs>h1 {
+    font-size: 18px;
+    color: var(--preto);
+    font-weight: 800;
+    font-family: "Nunito";
+    margin-bottom: 60px;
+}
+
+.inputDoc {
+    display: grid;
+    justify-content: baseline;
+    align-items: first baseline;
+    gap: 5px;
+}
+
+.inputDoc > input {
+    border: none;
+    outline: none;
+    background: #e1e1df;
+    height: 45px;
+    width: 300px;
+    color: var(--preto);
+    font-size: 15px;
+    font-style: "Nunito";
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.labelinputs {
+    font-size: 15px;
+    color: #555;
+    font-family: "Nunito";
+    font-weight: 700;
+}
+
+.div-tittle-docs>h2 {
+    font-size: 16px;
+    color: #555;
+    font-weight: 800;
+    font-family: "Nunito";
+    margin-top: 40px;
+
+}
+
+.div-certida-nasc {
+    /* border: 2px solid green; */
+    background: #ececec;
+    display: flex;
+    height: 35px;
+    ;
+    align-items: center;
+    gap: 6px;
+    width: 60%;
+    padding-left: 10px;
+}
+
+.div-certida-nasc>i {
+    color: #555;
+    font-size: 20px;
+    /* border: 1px solid red; */
+}
+
+.div-certida-nasc>h3 {
+    /* border: 1px solid red; */
+    font-size: 15px;
+    font-family: "Nunito";
+    color: #555;
+    width: auto;
+}
+
+.btn-form-doc {
+    background: linear-gradient(to bottom, var(--rosa3), var(--rosa2));
+    border: none;
+    border-radius: 50px;
+    width: 120px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    color: var(--branco);
+}
+
+.btn-form-doc>h1 {
+    font-size: 18px;
+}
+
+.btn-form-doc>i {
+    font-size: 24px;
+}

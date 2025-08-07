@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+:root{
+    --rosa1: #b42276;
+    --rosa2: #cd348c;
+    --rosa3: #ed5aae;
+    --gelo: #f1f1f1;
+    --preto: #262626;
+    --branco: #ffff;
+}
+
+
+.page-content{
+    background: var(--branco);
+}
+
+.div-img-logo{
+    /* border: solid 1px blue; */
+    /* margin-top: 20px; */
+    margin-left: 10px;
+    width: 90%;
+    height: auto;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.div-img-logo > img {
+    width: 150px;
+}
+
+.div-tittle{
+    /* border: solid 1px rgb(0, 255, 60); */
+    /* margin-left: 10px; */
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width: 95%;
+    height: 160px;
+}
+
+.div-tittle > h1{
+    /* position: relative;
+    top: -40px; */
+    color: var(--rosa1);
+    font-size: 60px;
+    font-weight:700;
+    font-family: "Nunito";
+}
+
+.div-sub-tittle{
+    /* border: solid 1px rgb(255, 0, 0); */
+    width: 95%;
+    height: 50px;
+}
+
+.div-sub-tittle > p{
+    position: relative;
+    top: -20px;
+    font-size: 14px;
+    font-weight:700;
+    color: var(--rosa2);
+    font-family: "Nunito",
+    
+}
+
+.div-matricula{
+    /* border: 1px solid red; */
+    display:grid;
+    align-items: center;
+    justify-content: center;
+    /* margin-left: 5px; */
+}
+
+.div-matricula p{
+    font-size: 14px;
+    font-weight:700;
+    color: var(--rosa3);
+    font-family: "Nunito",
+}
+
+.div-btn-matricula{
+    /* border: 1px solid blue; */
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.matricula-btn{
+    width: 200px;
+    height: 65px;
+    border-radius:50px;
+    border: none;
+    outline:none;
+    background: linear-gradient(to bottom, var(--rosa3), #bd0859);
+    transition: background 1.0s ease-in; /* ainda não é suficiente */
+    /* background: linear-gradient(to left, red, blue); */
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Nunito";
+    color: var(--branco);
+}
+
+
+.div-cards{
+    /* border: 2px solid brown; */
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 35px;
+    gap: 6px;
+}
+
+.card{
+    width: 150px;
+    height: 80px;
+    padding: 10px;
+    margin: 0;
+    background: var(--rosa3);
+    color: var(--branco);
+}
+
+.top-card{
+    /* border: 2px solid green; */
+    display:flex;
+    gap: 20px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.top-card > i{
+    font-size: 22px;
+
+}
+
+.section-card{
+    /* border: 2px solid blue; */
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 12px;
+    position: relative;
+    top: -18px;
+    width: 150px;
+}
+
+.section-card > i{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.toolbar{
+    height: 80px;
+}
+
+.tab-link{
+    display: flex;
+    justify-content: center;
+    flex-flow: column wrap;
+}
+
+.toolbar-inner .link{    
+    flex:1;
+    height: 80px;  
+    line-height: 25px; 
+	font-weight:bold;    
+}
+
+.toolbar-inner .link:not(.active){
+    color:gray;
+	font-weight:normal;
+}
+
+.toolbar-inner > .link i{
+    font-size: 28px;
+}
